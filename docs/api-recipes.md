@@ -438,7 +438,7 @@ $ curl -sS "$BASE/api/upgrades.atom?network=testnet&limit=5"
   <author><name>SoroVault</name></author>
   <link rel="self" href="/api/upgrades.atom?limit=5&amp;network=testnet" type="application/atom+xml"/>
   <entry>
-    <id>urn:sorovault:upgrade:testnet:CDZZXVGUCLBUTE3WDD6TF2NXPTBPOYTVPPBBIZMSPVIQLUG226XJ4PAN:0f5bd7b2e93efd1c07d2f5b1f0f2f2a1c0d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7</id>
+    <id>urn:sorovault:upgrade:testnet:CDZZXVGUCLBUTE3WDD6TF2NXPTBPOYTVPPBBIZMSPVIQLUG226XJ4PAN:0f5bd7b2e93efd1c07d2f5b1f0f2f2a1c0d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7:2026-09-01T10:02:00Z</id>
     <title>CDZZXVGUCLBUTE3WDD6TF2NXPTBPOYTVPPBBIZMSPVIQLUG226XJ4PAN upgraded on testnet</title>
     <updated>2026-09-01T10:02:00Z</updated>
     <link rel="alternate" href="/api/contracts/CDZZXVGUCLBUTE3WDD6TF2NXPTBPOYTVPPBBIZMSPVIQLUG226XJ4PAN?network=testnet" type="application/json"/>
